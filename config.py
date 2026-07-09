@@ -1,0 +1,35 @@
+import os
+SPOTIFY_CLIENT_ID = os.getenv("SPOTIFY_CLIENT_ID", "86de3861f0b14a6bae1dc1a644c60d5c")
+SPOTIFY_CLIENT_SECRET = os.getenv("SPOTIFY_CLIENT_SECRET", "57e7624634a64c3c87d14496b91d25b3")
+SPOTIFY_REDIRECT_URI = os.getenv("SPOTIFY_REDIRECT_URI", "http://127.0.0.1:8888/callback")
+SPOTIFY_SCOPE = (
+    "user-modify-playback-state "
+    "user-read-playback-state "
+    "user-read-currently-playing"
+)
+SPOTIFY_CACHE_PATH = ".spotify_token_cache"
+CAMERA_INDEX = 0          
+FRAME_WIDTH = 960
+FRAME_HEIGHT = 720
+FLIP_CAMERA = True        
+MAX_NUM_HANDS = 1
+MIN_DETECTION_CONFIDENCE = 0.7
+MIN_TRACKING_CONFIDENCE = 0.7
+GESTURE_COOLDOWN_SECONDS = 2.0
+GESTURE_STABILITY_FRAMES = 5
+VOLUME_STEP = 10
+
+GESTURE_THUMBS_UP = "Thumbs Up"
+GESTURE_OPEN_PALM = "Open Palm"
+GESTURE_POINT_RIGHT = "Point Right"
+GESTURE_POINT_LEFT = "Point Left"
+GESTURE_VICTORY = "Victory Sign"
+GESTURE_ROCK = "Rock Sign"
+GESTURE_NONE = "No Gesture"
+
+WINDOW_NAME = "Gesture Controlled Spotify"
+FONT = "FONT_HERSHEY_SIMPLEX"   
+TEXT_COLOR = (255, 255, 255)
+ACCENT_COLOR = (30, 215, 96)     
+WARNING_COLOR = (0, 0, 255)
+PANEL_COLOR = (20, 20, 20)
